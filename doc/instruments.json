@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-11-25T16:42:03+00:00",
+ "generated": "2026-12-06T19:49:49+00:00",
  "plugins": [
   {
    "plugin-name": "pymodaq_plugins_acs_motion",
@@ -1392,7 +1392,7 @@
   {
    "plugin-name": "pymodaq_plugins_mockexamples",
    "display-name": "Mockexamples",
-   "version": "5.3.9",
+   "version": "5.3.11",
    "pymodaq": ">=5.3.9",
    "homepage": "https://pypi.org/project/pymodaq_plugins_mockexamples/",
    "authors": [
@@ -1528,6 +1528,14 @@
     ]
    },
    "releases": [
+    {
+     "version": "5.3.11",
+     "pymodaq": ">=5.3.9"
+    },
+    {
+     "version": "5.3.10",
+     "pymodaq": ">=5.3.9"
+    },
     {
      "version": "5.3.9",
      "pymodaq": ">=5.3.9"
